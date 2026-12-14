@@ -23,11 +23,10 @@ npm run build
 ## Production build (GitHub Pages)
 
 ```bash
-cd site && npm install && npm run build
-node ../scripts/sync-pages-root.mjs
+npm run build:pages
 ```
 
-That copies `site/dist/` onto the repo root (`/en/`, `/data/`, …) for publishing on `main`.
+That builds, copies `site/dist/` onto the repo root (`/en/`, `/data/`, …), and regenerates `sitemap.xml`.
 
 ## Layout
 
