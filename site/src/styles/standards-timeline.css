@@ -1,0 +1,482 @@
+.stl {
+  max-width: none;
+}
+
+.stl__lead {
+  max-width: var(--prose-max);
+}
+
+.stl-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 1.5rem 0 1rem;
+  padding: 0.35rem;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--panel) 88%, var(--brand));
+  border: 1px solid var(--border);
+}
+
+.stl-tabs__btn {
+  flex: 1 1 8rem;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--mid);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+
+.stl-tabs__btn:hover {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--soft) 65%, transparent);
+}
+
+.stl-tabs__btn--active {
+  color: var(--on-navy);
+  background: var(--blue);
+  border-color: color-mix(in srgb, var(--blue) 80%, var(--ink));
+}
+
+.stl-filters {
+  margin-bottom: 1rem;
+}
+
+.stl-filters__title {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.stl-filters__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+}
+
+.stl-filters label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.stl-filters input,
+.stl-filters select {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  font: inherit;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.stl-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.stl-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: none;
+}
+
+.stl-legend__dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.stl-marker--standard {
+  background: var(--blue);
+}
+
+.stl-marker--law-intl {
+  background: color-mix(in srgb, var(--brand) 75%, var(--blue));
+}
+
+.stl-marker--law-fr {
+  background: #059669;
+}
+
+.stl-flow {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 0.35rem;
+  border-left: 2px solid var(--border);
+}
+
+.stl-event {
+  position: relative;
+  list-style: none;
+  margin: 0 0 2rem;
+  padding-left: 1.75rem;
+  max-width: none;
+}
+
+.stl-event__date {
+  display: none;
+}
+
+.stl-marker {
+  position: absolute;
+  left: -0.55rem;
+  top: 1.35rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 3px solid var(--panel);
+  box-shadow: var(--shadow-sm);
+}
+
+.stl-marker__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--panel) 40%, transparent);
+  animation: stl-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes stl-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stl-marker__pulse {
+    animation: none;
+    opacity: 0.35;
+  }
+}
+
+.stl-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.stl-card__title {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+.stl-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.stl-badge {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-radius: var(--radius-sm);
+}
+
+.stl-badge--major {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.stl-badge--type {
+  background: var(--soft);
+  color: var(--brand);
+}
+
+.stl-badge--muted {
+  background: color-mix(in srgb, var(--border) 55%, var(--panel));
+  color: var(--muted);
+  font-weight: 700;
+}
+
+[data-theme='dark'] .stl-badge--major {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.stl-card__summary {
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+  max-width: none;
+}
+
+.stl-card__details {
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.stl-card__detail-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.stl-card__impact {
+  color: var(--link);
+  font-weight: 600;
+  max-width: none;
+}
+
+.stl-card__toggle {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--link);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.stl-empty {
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--muted);
+  max-width: none;
+}
+
+.stl-relation {
+  margin-top: 2.5rem;
+}
+
+.stl-relation__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.stl-relation__card {
+  max-width: none;
+}
+
+.stl-relation__letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 1.15rem;
+  background: var(--soft);
+  color: var(--brand);
+}
+
+.stl-relation__subtitle {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 0 0 0.5rem;
+}
+
+.stl-footnote {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+  max-width: var(--prose-max);
+}
+
+.stl-focus__intro {
+  margin-bottom: 1.5rem;
+  max-width: none;
+}
+
+.stl-focus__badge {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, #059669 18%, var(--panel));
+  color: #047857;
+}
+
+[data-theme='dark'] .stl-focus__badge {
+  color: #6ee7b7;
+}
+
+.stl-focus__title {
+  margin-top: 0;
+}
+
+.stl-focus__lead {
+  max-width: none;
+}
+
+.stl-focus__highlights {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.stl-focus__highlight {
+  max-width: none;
+}
+
+.stl-focus__highlight-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #059669;
+  line-height: 1.2;
+}
+
+.stl-focus__highlight-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.stl-focus__steps {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  counter-reset: stl-step;
+}
+
+.stl-focus__step {
+  max-width: none;
+  border-left: 4px solid var(--hero-sky);
+}
+
+.stl-focus__step-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.stl-focus__obligations {
+  max-width: none;
+  background: color-mix(in srgb, var(--brand) 92%, var(--ink));
+  color: var(--on-navy);
+  border-color: transparent;
+}
+
+.stl-focus__obligations h3 {
+  color: var(--on-navy);
+}
+
+.stl-focus__obligations li {
+  max-width: none;
+  color: var(--on-navy-lead);
+}
+
+@media (min-width: 56rem) {
+  .stl-flow {
+    margin-left: 7.5rem;
+  }
+
+  .stl-event {
+    padding-left: 2rem;
+  }
+
+  .stl-event__date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    position: absolute;
+    left: -8.5rem;
+    top: 1.1rem;
+    width: 6.75rem;
+    text-align: right;
+  }
+
+  .stl-event__year {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .stl-event__when {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .stl-marker {
+    left: -0.62rem;
+  }
+}
+
+@media print {
+  .stl-tabs,
+  .stl-filters {
+    display: none !important;
+  }
+
+  .stl-panel[hidden] {
+    display: none !important;
+  }
+
+  .stl-card__toggle {
+    display: none;
+  }
+
+  .stl-card__details {
+    display: block !important;
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "events": [
+    {
+      "id": "ada-1990",
+      "year": "1990",
+      "date": "26 de julho de 1990",
+      "title": "Americans with Disabilities Act (ADA)",
+      "country": "EUA",
+      "category": "law",
+      "region": "international",
+      "importance": "critical",
+      "summary": "Lei histórica antidiscriminação para pessoas com deficiência nos Estados Unidos.",
+      "details": "Embora focada em espaços físicos, a ADA passou a orientar expectativas sobre serviços digitais por meio de regulamentação e jurisprudência.",
+      "impact": "Base para acessibilidade web no setor privado nos EUA."
+    },
+    {
+      "id": "sec508-1998",
+      "year": "1998",
+      "date": "7 de agosto de 1998",
+      "title": "Section 508 (Rehabilitation Act)",
+      "country": "EUA",
+      "category": "law",
+      "region": "international",
+      "importance": "high",
+      "summary": "Exigência federal de TIC acessível nos EUA.",
+      "details": "Agências federais devem adquirir e usar tecnologia acessível, incluindo sites e software.",
+      "impact": "Primeiro grande marco de compras públicas acessíveis."
+    },
+    {
+      "id": "wcag1-1999",
+      "year": "1999",
+      "date": "5 de maio de 1999",
+      "title": "WCAG 1.0",
+      "country": "W3C",
+      "category": "standard",
+      "region": "global",
+      "importance": "high",
+      "summary": "Primeiro padrão internacional de acessibilidade web do W3C WAI.",
+      "details": "Quatorze diretrizes centradas em HTML e estrutura.",
+      "impact": "Raiz histórica da prática atual."
+    },
+    {
+      "id": "art47-2005",
+      "year": "2005",
+      "date": "11 de fevereiro de 2005",
+      "title": "Lei francesa — artigo 47",
+      "country": "França",
+      "category": "law",
+      "region": "france",
+      "importance": "critical",
+      "summary": "Dever legal fundador para serviços digitais públicos na França.",
+      "details": "Estabelece o princípio de acessibilidade sem sanções financeiras imediatas.",
+      "impact": "Esqueleto jurídico do setor público francês."
+    },
+    {
+      "id": "wcag2-2008",
+      "year": "2008",
+      "date": "11 de dezembro de 2008",
+      "title": "WCAG 2.0",
+      "country": "W3C",
+      "category": "standard",
+      "region": "global",
+      "importance": "critical",
+      "summary": "Reestruturação em torno dos quatro princípios POUR.",
+      "details": "Perceptível, Operável, Compreensível e Robusto; níveis A, AA e AAA.",
+      "impact": "Referência técnica internacional duradoura."
+    },
+    {
+      "id": "rgaa1-2009",
+      "year": "2009",
+      "date": "14 de maio de 2009",
+      "title": "Primeiro decreto & RGAA v1",
+      "country": "França",
+      "category": "standard",
+      "region": "france",
+      "importance": "high",
+      "summary": "Referencial francês operacional para medir conformidade.",
+      "details": "Converte o artigo 47 em critérios verificáveis.",
+      "impact": "Padronização de auditorias no setor público francês.",
+      "benchmarkId": "rgaa-4-1-2",
+      "sourceUrl": "https://accessibilite.numerique.gouv.fr/"
+    },
+    {
+      "id": "w3c-eval-tools-list",
+      "year": "2013",
+      "date": "2013 (diretório)",
+      "title": "W3C WAI: lista de ferramentas de avaliação web",
+      "country": "W3C WAI",
+      "category": "standard",
+      "region": "global",
+      "importance": "normal",
+      "summary": "Diretório filtrável de ferramentas, mantido com dados dos fornecedores.",
+      "details": "O W3C não endossa produtos; ajuda compradores e auditores a descobrir opções.",
+      "impact": "Complementa benchmarks como este.",
+      "benchmarkId": "w3c-wai-liste-d-outils-d-valuation-de-l-accessibilit-web",
+      "sourceUrl": "https://www.w3.org/WAI/test-evaluate/tools/list/"
+    },
+    {
+      "id": "en301549-2014",
+      "year": "2014",
+      "date": "fevereiro de 2014",
+      "title": "EN 301 549 (primeira versão harmonizada)",
+      "country": "Europa",
+      "category": "standard",
+      "region": "europe",
+      "importance": "high",
+      "summary": "Norma europeia harmonizada para compras de TIC.",
+      "details": "Integra critérios WCAG em contratos públicos europeus.",
+      "impact": "Base técnica de políticas da UE.",
+      "benchmarkId": "en-301-549",
+      "sourceUrl": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/"
+    },
+    {
+      "id": "lbi-2015",
+      "year": "2015",
+      "date": "23 de julho de 2015",
+      "title": "Lei Brasileira de Inclusão (LBI 13.146/2015)",
+      "country": "Brasil",
+      "category": "law",
+      "region": "brazil",
+      "importance": "critical",
+      "summary": "Marco nacional de inclusão e acessibilidade em serviços e TIC.",
+      "details": "Estabelece deveres gerais e permite regulamentação setorial.",
+      "impact": "Ancoragem jurídica das políticas digitais brasileiras."
+    },
+    {
+      "id": "loi-rep-num-2016",
+      "year": "2016",
+      "date": "7 de outubro de 2016",
+      "title": "Lei da República Digital (França)",
+      "country": "França",
+      "category": "law",
+      "region": "france",
+      "importance": "high",
+      "summary": "Primeira multa teórica ligada ao artigo 47.",
+      "details": "Multa administrativa de até €25.000, com fiscalização limitada no início.",
+      "impact": "Sinal político de endurecimento."
+    },
+    {
+      "id": "dir2102-2016",
+      "year": "2016",
+      "date": "26 de outubro de 2016",
+      "title": "Diretiva europeia 2016/2102",
+      "country": "Europa",
+      "category": "law",
+      "region": "europe",
+      "importance": "critical",
+      "summary": "Regras de acessibilidade para sites e apps do setor público na UE.",
+      "details": "Exige EN 301 549 e declaração de acessibilidade.",
+      "impact": "Harmonização entre estados membros."
+    },
+    {
+      "id": "wcag21-2018",
+      "year": "2018",
+      "date": "20 de junho de 2018",
+      "title": "WCAG 2.1",
+      "country": "W3C",
+      "category": "standard",
+      "region": "global",
+      "importance": "high",
+      "summary": "Critérios adicionais para mobile, toque e cognição.",
+      "details": "Dezessete novos critérios de sucesso.",
+      "impact": "Amplamente adotada antes do WCAG 2.2."
+    },
+    {
+      "id": "sec508-refresh-2018",
+      "year": "2018",
+      "date": "janeiro de 2018",
+      "title": "Atualização da Section 508 (WCAG 2.0 AA)",
+      "country": "EUA",
+      "category": "law",
+      "region": "international",
+      "importance": "high",
+      "summary": "Regra federal com referência explícita ao WCAG 2.0 nível AA.",
+      "details": "Alinha compras federais a critérios W3C reconhecidos.",
+      "impact": "Marco WCAG para o governo federal dos EUA."
+    },
+    {
+      "id": "decree-brazil-web-2018",
+      "year": "2018",
+      "date": "3 de dezembro de 2018",
+      "title": "Decreto 9.296/2018 (e-governo acessível)",
+      "country": "Brasil",
+      "category": "law",
+      "region": "brazil",
+      "importance": "high",
+      "summary": "Regulamenta acessibilidade de sites e serviços federais.",
+      "details": "Operacionaliza o modelo eMAG e a LBI no monitoramento público.",
+      "impact": "Ponte entre lei e prática digital cotidiana."
+    },
+    {
+      "id": "eaa-2019",
+      "year": "2019",
+      "date": "17 de abril de 2019",
+      "title": "European Accessibility Act (EAA)",
+      "country": "Europa",
+      "category": "law",
+      "region": "europe",
+      "importance": "critical",
+      "summary": "Estende deveres a produtos e serviços privados em vários setores.",
+      "details": "E-commerce, bancos e transportes com aplicação plena a partir de 2025.",
+      "impact": "Expansão histórica além do setor público."
+    },
+    {
+      "id": "decree-2019-fr",
+      "year": "2019",
+      "date": "24 de julho de 2019",
+      "title": "Decreto francês 2019-768",
+      "country": "França",
+      "category": "law",
+      "region": "france",
+      "importance": "critical",
+      "summary": "Estende obrigações a grandes empresas privadas.",
+      "details": "Receita > €250M exige declaração e plano plurianual.",
+      "impact": "Grandes operadores sob o artigo 47."
+    },
+    {
+      "id": "rgaav4-2019",
+      "year": "2019",
+      "date": "20 de setembro de 2019",
+      "title": "RGAA versão 4",
+      "country": "França",
+      "category": "standard",
+      "region": "france",
+      "importance": "high",
+      "summary": "Referencial francês alinhado ao WCAG 2.1 (106 critérios).",
+      "details": "A versão 4.1.2 está em vigor no nosso benchmark.",
+      "impact": "Padrão cotidiano de auditorias públicas na França.",
+      "benchmarkId": "rgaa-4-1-2",
+      "sourceUrl": "https://accessibilite.numerique.gouv.fr/"
+    },
+    {
+      "id": "w3c-act-2019",
+      "year": "2019",
+      "date": "2019 (formato ACT)",
+      "title": "W3C ACT Rules (Accessibility Conformance Testing)",
+      "country": "W3C WAI",
+      "category": "standard",
+      "region": "global",
+      "importance": "normal",
+      "summary": "Formato comum para regras de teste de conformidade.",
+      "details": "Permite comparar implementações de motores automatizados; define regras, não testa páginas.",
+      "impact": "Melhora comparabilidade entre ferramentas.",
+      "benchmarkId": "w3c-act-rules-accessibility-conformance-testing",
+      "sourceUrl": "https://www.w3.org/WAI/standards-guidelines/act/"
+    },
+    {
+      "id": "aria-apg-2019",
+      "year": "2019",
+      "date": "2019 (padrões APG)",
+      "title": "ARIA Authoring Practices Guide (APG)",
+      "country": "W3C WAI",
+      "category": "standard",
+      "region": "global",
+      "importance": "normal",
+      "summary": "Guia de padrões acessíveis para widgets ARIA.",
+      "details": "Referência em auditorias manuais de componentes.",
+      "impact": "Complementa o texto WCAG com comportamentos esperados.",
+      "benchmarkId": "aria-authoring-practices-guide-apg",
+      "sourceUrl": "https://www.w3.org/WAI/ARIA/apg/"
+    },
+    {
+      "id": "title-ii-2024",
+      "year": "2024",
+      "date": "abril de 2024 (regra final)",
+      "title": "Regra ADA Title II (governos estaduais e locais)",
+      "country": "EUA",
+      "category": "law",
+      "region": "international",
+      "importance": "critical",
+      "summary": "Exige WCAG 2.1 AA para muito conteú web público local nos EUA.",
+      "details": "Prazos escalonados de conformidade para entidades cobertas.",
+      "impact": "Limite técnico explícito em larga escala."
+    },
+    {
+      "id": "ord-2023-fr",
+      "year": "2023",
+      "date": "6 de setembro de 2023",
+      "title": "Portaria francesa 2023-859 — fiscalização ARCOM",
+      "country": "França",
+      "category": "law",
+      "region": "france",
+      "importance": "critical",
+      "summary": "Multas técnicas de €50.000; ARCOM como autoridade nacional.",
+      "details": "Investigação, notificações formais e publicação de sanções.",
+      "impact": "Mudança para fiscalização ativa no setor público."
+    },
+    {
+      "id": "wcag22-2023",
+      "year": "2023",
+      "date": "5 de outubro de 2023",
+      "title": "WCAG 2.2",
+      "country": "W3C",
+      "category": "standard",
+      "region": "global",
+      "importance": "critical",
+      "summary": "Recomendação W3C referenciada pela EN 301 549 e pelo futuro RGAA 5.",
+      "details": "Nove novos critérios focados em foco, arrastar e assistência cognitiva.",
+      "impact": "Linha de base técnica atual neste benchmark.",
+      "benchmarkId": "wcag-2-2",
+      "sourceUrl": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "id": "abnt-17225-2025",
+      "year": "2025",
+      "date": "11 de março de 2025",
+      "title": "ABNT NBR 17225:2025",
+      "country": "Brasil",
+      "category": "standard",
+      "region": "brazil",
+      "importance": "high",
+      "summary": "Norma brasileira baseada no WCAG 2.2 (96 requisitos A/AA).",
+      "details": "Referencial nacional para conteúdo e aplicações web.",
+      "impact": "Padrão operacional para auditorias no Brasil.",
+      "benchmarkId": "abnt-nbr-17225-2025",
+      "sourceUrl": "https://todosnaweb.ceweb.br/publicacoes/wcag-2-2-abnt-17225"
+    },
+    {
+      "id": "eaa-enforcement-2025",
+      "year": "2025",
+      "date": "28 de junho de 2025",
+      "title": "Aplicação da EAA nos estados membros",
+      "country": "Europa",
+      "category": "law",
+      "region": "europe",
+      "importance": "critical",
+      "summary": "Serviços privados no escopo devem cumprir requisitos da EAA.",
+      "details": "Fiscalização de mercado e proteção ao consumidor entram em operação.",
+      "impact": "Obrigação em escala industrial para comércio e finanças."
+    },
+    {
+      "id": "en301549-2026",
+      "year": "2026",
+      "date": "2 de setembro de 2026",
+      "title": "EN 301 549 versão 4.1.1",
+      "country": "Europa",
+      "category": "standard",
+      "region": "europe",
+      "importance": "high",
+      "summary": "Última versão publicada acompanhada neste benchmark.",
+      "details": "Reflete WCAG 2.2; ainda não citada no JOUE segundo nossa vigilância.",
+      "impact": "Prepara RGAA 5 e compras públicas.",
+      "benchmarkId": "en-301-549",
+      "sourceUrl": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/"
+    },
+    {
+      "id": "wcag3-wd-2026",
+      "year": "2026",
+      "date": "10 de setembro de 2026",
+      "title": "WCAG 3.0 (Working Draft)",
+      "country": "W3C",
+      "category": "standard",
+      "region": "global",
+      "importance": "normal",
+      "summary": "Rascunho de nova geração em evolução no W3C.",
+      "details": "Ainda não é linha de base aplicável; acompanhar em vigilância.",
+      "impact": "Sinal de evolução além do WCAG 2.x.",
+      "benchmarkId": "wcag-3-0-working-draft",
+      "sourceUrl": "https://www.w3.org/TR/2026/WD-wcag-3.0-20260910/"
+    },
+    {
+      "id": "rgaa5-announce-2026",
+      "year": "2026",
+      "date": "3 de novembro de 2026",
+      "title": "RGAA 5 (anúncio)",
+      "country": "França",
+      "category": "standard",
+      "region": "france",
+      "importance": "high",
+      "summary": "Lançamento previsto para dezembro de 2026; decreto em 2027 (DesignGouv).",
+      "details": "Amplia escopo e integra WCAG 2.2 / EN 301 549 v4.1.1.",
+      "impact": "Ferramentas francesas precisarão migrar do RGAA 4.1.x.",
+      "benchmarkId": "rgaa-5-annonce",
+      "sourceUrl": "https://design.numerique.gouv.fr/articles/2026-11-03-rgaa5/"
+    }
+  ],
+  "focusFr": {
+    "badge": "Eixo da regulação francesa",
+    "title": "Artigo 47 da lei de 11 de fevereiro de 2005",
+    "description": "Na França, acessibilidade digital é dever legal. Em vinte anos, evoluiu do princípio à fiscalização pela ARCOM com sanções financeiras.",
+    "highlights": [
+      {
+        "value": "€50.000",
+        "label": "Multa técnica por site público",
+        "detail": "Renovável a cada seis meses."
+      },
+      {
+        "value": "€25.000",
+        "label": "Multa administrativa",
+        "detail": "Declaração ausente ou inadequada na home."
+      },
+      {
+        "value": "ARCOM",
+        "label": "Autoridade supervisora",
+        "detail": "Investiga e publica sanções."
+      }
+    ],
+    "stepsTitle": "Seis fases históricas do artigo 47",
+    "steps": [
+      {
+        "phase": "Fase 1 — 2005",
+        "title": "Princípio legal",
+        "law": "Lei 2005-102 (art. 47)",
+        "text": "Dever sem grade técnica nem multa imediata."
+      },
+      {
+        "phase": "Fase 2 — 2009",
+        "title": "RGAA técnico",
+        "law": "Decreto 2009-546",
+        "text": "Critérios mensuráveis; fiscalização ainda fraca."
+      },
+      {
+        "phase": "Fase 3 — 2016",
+        "title": "Primeiras multas teóricas",
+        "law": "Lei República Digital",
+        "text": "Até €25.000, pouco aplicadas."
+      },
+      {
+        "phase": "Fase 4 — 2019",
+        "title": "Setor privado grande porte",
+        "law": "Decreto 2019-768",
+        "text": "Empresas com receita > €250M devem declarar e planejar."
+      },
+      {
+        "phase": "Fase 5 — 2023",
+        "title": "ARCOM",
+        "law": "Portaria 2023-859",
+        "text": "Multas técnicas de €50.000 semestrais."
+      },
+      {
+        "phase": "Fase 6 — 2025+",
+        "title": "Fiscalização ativa",
+        "law": "EAA / DGCCRF & ARCOM",
+        "text": "Comércio sob vigilância; setor público sob ARCOM."
+      }
+    ],
+    "obligationsTitle": "Três obrigações concretas hoje",
+    "obligations": [
+      {
+        "title": "Declaração de acessibilidade",
+        "text": "Relatório público com auditoria, não conformidades e canal de ajuda."
+      },
+      {
+        "title": "Plano plurianual",
+        "text": "Roteiro de três anos com formação e orçamento."
+      },
+      {
+        "title": "Status na página inicial",
+        "text": "Rótulo visível de conformidade ligado à declaração."
+      }
+    ]
+  },
+  "focusUs": {
+    "badge": "Trajetória nos EUA",
+    "title": "Da ADA a limiares WCAG explícitos",
+    "description": "Camadas de direito civil, compras federais (Section 508) e regulação de agências. A regra Title II de 2024 cita WCAG 2.1 AA.",
+    "highlights": [
+      {
+        "value": "ADA",
+        "label": "Direitos civis",
+        "detail": "Escopo amplo; web por orientação e litígio."
+      },
+      {
+        "value": "508",
+        "label": "TIC federal",
+        "detail": "Atualização alinhada ao WCAG 2.0 AA."
+      },
+      {
+        "value": "WCAG 2.1 AA",
+        "label": "Regra Title II",
+        "detail": "Limiar para governos locais e estaduais."
+      }
+    ],
+    "stepsTitle": "Seis fases da política digital pública nos EUA",
+    "steps": [
+      {
+        "phase": "Fase 1 — 1990",
+        "title": "ADA sancionada",
+        "law": "ADA 1990",
+        "text": "Proíbe discriminação; extensão gradual ao digital."
+      },
+      {
+        "phase": "Fase 2 — 1998",
+        "title": "Section 508",
+        "law": "Rehabilitation Act §508",
+        "text": "TIC acessível em contratos federais."
+      },
+      {
+        "phase": "Fase 3 — anos 2010",
+        "title": "Litígio e acordos",
+        "law": "DOJ e tribunais",
+        "text": "Varejo e educação negociam com base WCAG."
+      },
+      {
+        "phase": "Fase 4 — 2018",
+        "title": "Atualização 508",
+        "law": "Regra ICT 2018",
+        "text": "Referência explícita ao WCAG 2.0 AA."
+      },
+      {
+        "phase": "Fase 5 — 2024",
+        "title": "Regra Title II web",
+        "law": "Regra final DOJ",
+        "text": "WCAG 2.1 AA para conteúdo web e móvel público."
+      },
+      {
+        "phase": "Fase 6 — 2025+",
+        "title": "Prazos operacionais",
+        "law": "Porte das entidades",
+        "text": "Auditorias e cláusulas contratuais com versões WCAG nomeadas."
+      }
+    ]
+  },
+  "focusBr": {
+    "badge": "Trajetória no Brasil",
+    "title": "LBI, e-governo e ABNT NBR 17225",
+    "description": "Lei de inclusão, decretos federais e norma ABNT derivada do WCAG 2.2 para auditorias e fornecedores.",
+    "highlights": [
+      {
+        "value": "LBI",
+        "label": "Lei de inclusão",
+        "detail": "Lei 13.146/2015."
+      },
+      {
+        "value": "eMAG",
+        "label": "Modelo público",
+        "detail": "Referência para sites governamentais."
+      },
+      {
+        "value": "ABNT 17225",
+        "label": "Norma 2025",
+        "detail": "Alinhada ao WCAG 2.2 A/AA."
+      }
+    ],
+    "stepsTitle": "Seis fases da acessibilidade digital brasileira",
+    "steps": [
+      {
+        "phase": "Fase 1 — 2015",
+        "title": "Lei Brasileira de Inclusão",
+        "law": "Lei 13.146/2015",
+        "text": "Dever transversal em serviços."
+      },
+      {
+        "phase": "Fase 2 — 2017",
+        "title": "Atualizações eMAG",
+        "law": "eMAG 3.x",
+        "text": "Refina expectativas do e-governo federal."
+      },
+      {
+        "phase": "Fase 3 — 2018",
+        "title": "Decreto web federal",
+        "law": "Decreto 9.296/2018",
+        "text": "Monitoramento de serviços digitais."
+      },
+      {
+        "phase": "Fase 4 — anos 2020",
+        "title": "Compras e painéis",
+        "law": "Contratos públicos",
+        "text": "Cláusulas de acessibilidade em serviços ao cidadão."
+      },
+      {
+        "phase": "Fase 5 — 2025",
+        "title": "ABNT NBR 17225:2025",
+        "law": "Norma ABNT",
+        "text": "96 requisitos A/AA baseados no WCAG 2.2."
+      },
+      {
+        "phase": "Fase 6 — 2026+",
+        "title": "Alinhamento de ferramentas",
+        "law": "Auditorias e fornecedores",
+        "text": "Mapeamento ABNT com evolução W3C/UE dos editores."
+      }
+    ]
+  },
+  "standardsRelation": {
+    "title": "Como os principais padrões se relacionam",
+    "cards": [
+      {
+        "letter": "W",
+        "title": "WCAG (W3C)",
+        "subtitle": "Padrão técnico global",
+        "text": "Critérios mensuráveis — incluindo a Recomendação 2.2 deste benchmark."
+      },
+      {
+        "letter": "E",
+        "title": "EN 301 549",
+        "subtitle": "Norma europeia harmonizada",
+        "text": "Integra WCAG em compras de TIC — versão 4.1.1 aqui."
+      },
+      {
+        "letter": "R",
+        "title": "RGAA (França)",
+        "subtitle": "Referencial nacional",
+        "text": "Grade francesa (4.1.2 em vigor, versão 5 anunciada) para auditorias."
+      }
+    ]
+  }
+}

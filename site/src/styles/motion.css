@@ -1,0 +1,103 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-state='open'].dialog-overlay {
+    animation: fade-in var(--motion-medium) var(--ease-out);
+  }
+  [data-state='closed'].dialog-overlay {
+    animation: fade-out var(--motion-short) var(--ease-in);
+  }
+  [data-state='open'].dialog-content {
+    animation: slide-up var(--motion-medium) var(--ease-out);
+  }
+
+  .chrome-menu[data-state='open'] {
+    animation: chrome-menu-in var(--motion-short) var(--ease-out);
+  }
+
+  .chrome-menu[data-state='closed'] {
+    animation: chrome-menu-out var(--motion-instant) var(--ease-in);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-state='open'].dialog-overlay,
+  [data-state='closed'].dialog-overlay,
+  [data-state='open'].dialog-content,
+  .chrome-menu[data-state='open'],
+  .chrome-menu[data-state='closed'] {
+    animation: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes chrome-menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-0.15rem);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes chrome-menu-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
+.dialog-overlay {
+  background: rgba(6, 20, 40, 0.55);
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+}
+
+.dialog-content {
+  background: var(--panel);
+  color: var(--fg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--elev-4);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: min(85vh, 40rem);
+  overflow: auto;
+  padding: 1.25rem;
+  z-index: 51;
+}

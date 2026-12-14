@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Node / Vite (Observatory site under site/)
+_worktrees/
+node_modules/
+site/node_modules/
+dist/
+site/dist/
+dist-ssr/
+*.local
+.vite/
+coverage/
+.turbo/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
