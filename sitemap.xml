@@ -1,27 +1,315 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://accessibility-observatory.github.io/audit-tools/en/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/audit-tools/fr/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/audit-tools/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
+    <loc>https://accessibility-observatory.github.io/en/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/"/>
   </url>
   <url>
-    <loc>https://accessibility-observatory.github.io/audit-tools/fr/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/audit-tools/fr/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/audit-tools/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
+    <loc>https://accessibility-observatory.github.io/en/benchmark/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/benchmark/"/>
   </url>
   <url>
-    <loc>https://accessibility-observatory.github.io/audit-tools/pt/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/audit-tools/fr/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/audit-tools/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/audit-tools/en/"/>
+    <loc>https://accessibility-observatory.github.io/en/method/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/method/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/method/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/method/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/bookmarklets/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/assistive-technologies/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/pdf-documents-media/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/audit-management-reports/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/en/categories/standards-guidelines/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/benchmark/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/benchmark/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/method/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/method/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/method/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/method/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/engines-checkers-platforms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/manual-guided-inspection/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/bookmarklets/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/devtools-audit-browsers/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/contrast-colour-visual-safety/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/assistive-technologies/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/pdf-documents-media/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/audit-management-reports/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/emerging-ide-mcp-ai/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/fr/categories/standards-guidelines/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/benchmark/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/benchmark/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/method/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/method/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/method/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/method/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/engines-checkers-platforms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/engines-checkers-platforms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/engines-checkers-platforms/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/manual-guided-inspection/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/manual-guided-inspection/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/manual-guided-inspection/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/bookmarklets/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/bookmarklets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/bookmarklets/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/devtools-audit-browsers/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/devtools-audit-browsers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/devtools-audit-browsers/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/contrast-colour-visual-safety/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/contrast-colour-visual-safety/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/contrast-colour-visual-safety/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/assistive-technologies/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/assistive-technologies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/assistive-technologies/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/pdf-documents-media/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/pdf-documents-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/pdf-documents-media/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/audit-management-reports/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/audit-management-reports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/audit-management-reports/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/emerging-ide-mcp-ai/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/emerging-ide-mcp-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/emerging-ide-mcp-ai/"/>
+  </url>
+  <url>
+    <loc>https://accessibility-observatory.github.io/pt/categories/standards-guidelines/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://accessibility-observatory.github.io/fr/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://accessibility-observatory.github.io/pt/categories/standards-guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accessibility-observatory.github.io/en/categories/standards-guidelines/"/>
   </url>
 </urlset>

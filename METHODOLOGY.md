@@ -2,18 +2,21 @@
 
 This document explains how the Audit Tools Benchmark is built.
 
-Live pages:
+Live pages (benchmark section):
 
-- Français: https://accessibility-observatory.github.io/audit-tools/fr/
-- English: https://accessibility-observatory.github.io/audit-tools/en/
-- Português (Brasil): https://accessibility-observatory.github.io/audit-tools/pt/
+- Français: https://accessibility-observatory.github.io/fr/benchmark/
+- English: https://accessibility-observatory.github.io/en/benchmark/
+- Português (Brasil): https://accessibility-observatory.github.io/pt/benchmark/
+- Project home: https://accessibility-observatory.github.io/en/ (and `/fr/`, `/pt/`)
 
 Data (JSON), one file per language:
 
-- https://accessibility-observatory.github.io/audit-tools/data/benchmark.fr.json
-- https://accessibility-observatory.github.io/audit-tools/data/benchmark.en.json
-- https://accessibility-observatory.github.io/audit-tools/data/benchmark.pt.json
-- https://accessibility-observatory.github.io/audit-tools/benchmark-public.json (French, same as `benchmark.fr.json`, kept for old links)
+- https://accessibility-observatory.github.io/data/benchmark.fr.json
+- https://accessibility-observatory.github.io/data/benchmark.en.json
+- https://accessibility-observatory.github.io/data/benchmark.pt.json
+- https://accessibility-observatory.github.io/benchmark-public.json (French, same as `benchmark.fr.json`, kept for old links)
+
+Timeline structured data: `data/timeline.{en,fr,pt}.json` on the same host.
 
 Last update of the data: 8 December 2026.
 

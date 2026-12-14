@@ -9,6 +9,8 @@ Research brief for rebuilding the **Accessibility Audit Tools Benchmark** public
 
 **Scope of this note:** practices to borrow / reject, stack options, motion inventory, decision questions. **No UI implementation.** Benchmark data, `deja-vus`, and public automation folders were not modified.
 
+**Path note (2026-12):** The live app and JSON are published from `accessibility-observatory.github.io` at the site root (`/en/benchmark/`, `/data/…`). References below to `audit-tools/` describe the earlier layout.
+
 **Sources consulted (2026-12-08, Europe/Paris):**
 
 | Source | Paths / URLs |
